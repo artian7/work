@@ -1,0 +1,217 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Raleway", sans-serif;
+}
+
+section {
+    width: 100%;
+    height: auto;
+ 
+    background: #f0f0f0;
+    padding: 20px;
+    min-width: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.blog {
+    width: 100%;
+    height: 180.5px;
+   ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 32px 0;
+    gap: 20px;
+}
+
+h1 {
+    font-weight: 400;
+    font-size: 36px;
+}
+
+.blog>p>span {
+    background: black;
+    color: white;
+    padding: 3px 8px;
+}
+
+
+
+.menu {
+    width: 100%;
+display: flex;
+align-items: flex-start;
+justify-content: center;
+  
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.heading {
+    width: 700px;
+   
+    flex-grow: 1;
+}
+.heading_content{
+    width: 100%;
+    height: 552.83px;
+    box-shadow: 0 0 1px 2px rgba(128, 128, 128, 0.547);
+    margin: 20px 0;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+.heading_content>img{
+    width: 100%;
+    height: 284px;
+}
+
+.more{
+    width: 100%;
+   ;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.more>p>span{
+    background-color: black;
+    color: white;
+    padding: 3px 8px;
+}
+.box2>.more>p>span{
+    border-radius: 50%;
+}
+.name {
+    width: 166.66px;
+    
+    flex-grow: 1;
+}
+.name_content{
+    width: 100%;
+    margin: 20px 0;
+    box-shadow: 0 0 1px 2px rgba(128, 128, 128, 0.546);
+    padding: 20px;
+}
+.name_content>img{
+    width: 100%;
+    height: 209px;
+}
+.girl{
+     display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+.post{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+}
+.post>h2{
+    width: 100%;
+    height: 70px;
+    background: rgba(128, 128, 128, 0.072);
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+.post_block{
+    width: 100%;
+    height: 82.5px;
+    border-bottom: groove 1px gray;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+.post_block:hover{
+    background: rgba(128, 128, 128, 0.264);
+}
+.post_block>p{
+    flex-grow: 1;
+}
+.post_block>img{
+    width: 50px;
+    height: 50px;
+}
+.tag{
+    width: 100%;
+    /* height: 200px; */
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    
+}
+.tag>p{
+    background: rgba(128, 128, 128, 0.168);
+    padding: 3px 8px;
+    margin: 5px;
+
+}
+.tag>h2{
+    width: 100%;
+    height: 82.4px;
+
+    
+    background: rgba(128, 128, 128, 0.072);
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+#laksjfhgkzcxbvzruhghxflbhfiudghoiuserhtogislkjdfhgidgodlytudrotsreutseporituoipsjh{
+    background: black;
+    color: white;
+}
+.footer{
+    height: 179px;
+    width: 100%;
+    padding: 32px 16px;
+    background: #616161;
+    margin: 16px 0 0;
+}
+.footer>button{
+padding: 15px 24px;
+margin: 0 0 16px;
+border: none;
+}
+#pr{
+    color: #000 !important;
+    background-color: #00000066 ;
+
+}
+
+#ne,.ne{
+    color: #fff !important;
+    
+        background-color: #000;
+}
+
+#pr:hover {
+    background: rgba(128, 128, 128, 0.793);
+    color: rgba(0, 0, 0, 0.506);
+
+
+}
+
+#ne:hover {
+    color: #000 !important;
+
+    background-color: #fff ;
+}
+.footer>p>a{
+    text-decoration: none;
+    color: white;
+}
